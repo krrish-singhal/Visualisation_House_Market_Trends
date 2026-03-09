@@ -37,9 +37,9 @@ The project follows a structured workflow to deliver actionable insights:
 
 | Module | Epic | Estimated Time | Status | Assigned to |
 |---|---|---|---|---|
-| Collect the Dataset | Data Collection & Extraction from Database | 2h 30m | Review | Krish Singhal |
-| Loading the Dataset | Data Collection & Extraction from Database | 2h 30m | Review | Krish Singhal |
-| Data Cleaning | Data Preparation | 5h 0m | Review | Krish Singhal |
+| Collect the Dataset | Data Collection & Extraction from Database | 2h 30m | Review | Krrish Singhal |
+| Loading the Dataset | Data Collection & Extraction from Database | 2h 30m | Review | Krrish Singhal |
+| Data Cleaning | Data Preparation | 5h 0m | Review | Krrish Singhal |
 | No. of Unique Visualizations | Data Visualization | 5h 0m | Review | Mayank Kumar |
 | Responsive and Design of Dashboard | Dashboard | 5h 0m | Review | Mayank Kumar |
 | Design of Storyboard | Storyboard | 5h 0m | Review | Mayank Kumar |
