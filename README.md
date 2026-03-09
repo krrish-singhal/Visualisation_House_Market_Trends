@@ -46,7 +46,7 @@ The project follows a structured workflow to deliver actionable insights:
 | Amount of Data Loaded | Performance Testing | 1h 40m | Review | Mahan Singh |
 | Utilization of Filters | Performance Testing | 1h 40m | Review | Mahan Singh |
 | No. of Visualizations / Graphs | Performance Testing | 1h 40m | Review | Mahan Singh |
-| Publishing | Web Integration | 2h 30m | Review | Vidisha Singh |
+| Publishing | Web Integration | 2h 30m | Review | Mahan Singh |
 | Dashboard and Story Embed with UI with Flask | Web Integration | 2h 30m | Review | Mayank Dhingra |
 | Record Explanation Video for End to End Solution | Project Demonstration & Documentation | 2h 30m | Review | Mayank Dhingra |
 | Project Documentation | Project Demonstration & Documentation | 2h 30m | Review | Mayank Dhingra |
